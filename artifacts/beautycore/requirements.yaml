@@ -1,0 +1,5 @@
+packages:
+  "framer-motion": "For page transitions and scroll-triggered animations to provide a premium, modern feel"
+  "lucide-react": "For crisp, modern SVG icons in UI elements"
+  "clsx": "Utility for constructing tailwind classes conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
