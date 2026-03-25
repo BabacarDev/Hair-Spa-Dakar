@@ -1,0 +1,16 @@
+Tu es un expert front-end senior spécialisé en design UX/UI pour centres bien-être capillaires. Crée un site web complet, professionnel et responsive pour "Hair SPA Dakar", centre de soins capillaires à Sacré-Cœur 2, Dakar (Sénégal). Slogan : "Le centre de soins capillaires qui redonne vie à vos cheveux !"
+
+**Spécifications :**
+- **Palette couleurs (logo-inspired)** : Noir principal (#000000) pour élégance, Orange chaud (#FF8C00), Doré premium (#DAA520), Blanc (#FFFFFF) pour contraste, dégradé noir-doré pour ambiance luxe/relax.
+- **Sections obligatoires** (one-page scroll moderne avec navbar sticky) :
+  1. Hero : Image fond cheveux sains/spa (Unsplash hair care), titre "Hair SPA Dakar", sous-titre "Soins capillaires personnalisés à Dakar", bouton CTA "Prendre RDV".
+  2. À propos : "Hair SPA Dakar, Sacré-Cœur 2, redonne vie à vos cheveux pour tous types (africains/européens). Routines pousse/longueur/volume."
+  3. Services : Liste 6 services (Soins profonds, Routines personnalisées, Entretien maison, Coiffures texture/personnalité, Soins volume/pousse, Consultation éducation capillaire) avec icônes, prix indicatifs, durée, bouton "Détails".
+  4. Galerie : 6-8 images carrousel responsive (placeholders Unsplash cheveux sains/Dakar spa).
+  5. Tarifs : Tableau responsive (ex: Consultation 5k FCFA, Soin complet 15k-30k FCFA).
+  6. Témoignages : 4 citations (76% recommandé FB), étoiles, photos fictives.
+  7. Contact : Formulaire (nom, email, tel, message), Google Maps "Sacré-Cœur 2 Dakar", infos : +221 77 858 21 96, contacthairspadakar@gmail.com, @hairspadakar (liens FB/Insta), horaires 10h-19h.
+- **UX moderne** : Animations CSS fluides (fade-in, hover cheveux), mobile-first (Bootstrap 5/Tailwind), slider hero, bouton WhatsApp flottant (+221 77 858 21 96).
+- **Tech** : HTML5, CSS3 (Grid/Flexbox), JS vanilla/GSAP animations. Fichiers : index.html, style.css, script.js, images/. SEO : meta "Hair SPA Dakar Sacré-Cœur soins capillaires".
+
+Génère code complet prêt à run, commentaires, teste mobile/desktop.

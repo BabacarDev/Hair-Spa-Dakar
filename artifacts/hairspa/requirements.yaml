@@ -1,0 +1,10 @@
+packages:
+  "framer-motion": "For premium, smooth scroll animations and interaction effects"
+  "lucide-react": "For high-quality, consistent icons across the UI"
+
+images: []
+
+notes:
+  - "The application is a purely static, single-page React app."
+  - "No backend API integration is required; all data is hardcoded."
+  - "A contact form is included with simulated success handling."
