@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Scissors } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import logoUrl from "/logo-hairspa.png";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -27,18 +28,19 @@ export function Navbar() {
     <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-background/90 backdrop-blur-md border-b border-border/50 py-3 shadow-lg shadow-black/20"
-          : "bg-transparent py-5"
+          ? "bg-background/95 backdrop-blur-md border-b border-border py-2 shadow-sm shadow-accent/10"
+          : "bg-white/80 backdrop-blur-sm py-3"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
-          {/* Logo */}
-          <a href="#home" className="flex items-center gap-2 group">
-            <Scissors className="w-6 h-6 text-accent transform group-hover:-rotate-12 transition-transform duration-300" />
-            <span className="font-display font-bold text-2xl tracking-wide text-gradient-gold">
-              Hair SPA Dakar
-            </span>
+          {/* Logo image */}
+          <a href="#home" className="flex items-center">
+            <img
+              src={logoUrl}
+              alt="Hair SPA Dakar"
+              className="h-14 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Nav */}
@@ -48,7 +50,7 @@ export function Navbar() {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-sm font-medium text-foreground/80 hover:text-accent transition-colors duration-200"
+                    className="text-sm font-medium text-foreground/75 hover:text-primary transition-colors duration-200"
                   >
                     {link.name}
                   </a>
@@ -57,7 +59,7 @@ export function Navbar() {
             </ul>
             <a
               href="#contact"
-              className="px-6 py-2.5 rounded-full bg-primary text-primary-foreground font-medium text-sm hover:bg-primary/90 hover:shadow-[0_0_15px_rgba(255,140,0,0.4)] transition-all duration-300"
+              className="px-6 py-2.5 rounded-full bg-primary text-primary-foreground font-medium text-sm hover:bg-primary/90 hover:shadow-md hover:shadow-primary/30 transition-all duration-300"
             >
               Prendre RDV
             </a>
@@ -65,7 +67,7 @@ export function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-foreground hover:text-accent transition-colors"
+            className="md:hidden text-foreground hover:text-primary transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -84,7 +86,7 @@ export function Navbar() {
             <li key={link.name}>
               <a
                 href={link.href}
-                className="block text-base font-medium text-foreground/80 hover:text-accent transition-colors"
+                className="block text-base font-medium text-foreground/80 hover:text-primary transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.name}

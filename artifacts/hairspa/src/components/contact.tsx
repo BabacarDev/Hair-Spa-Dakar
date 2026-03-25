@@ -23,11 +23,11 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-[#0a0a0a]">
+    <section id="contact" className="py-24 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h3 className="text-accent font-medium uppercase tracking-widest text-sm mb-3">Réservez</h3>
-          <h2 className="text-3xl sm:text-5xl font-display font-bold text-white mb-6">Contactez-nous</h2>
+          <h3 className="text-primary font-medium uppercase tracking-widest text-sm mb-3">Réservez</h3>
+          <h2 className="text-3xl sm:text-5xl font-display font-bold text-foreground mb-6">Contactez-nous</h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-8 items-start mb-16">

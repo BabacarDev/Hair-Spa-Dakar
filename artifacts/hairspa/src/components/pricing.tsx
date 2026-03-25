@@ -37,11 +37,11 @@ export function Pricing() {
   ];
 
   return (
-    <section id="pricing" className="py-24 bg-[#0a0a0a]">
+    <section id="pricing" className="py-24 bg-secondary/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h3 className="text-accent font-medium uppercase tracking-widest text-sm mb-3">Transparence</h3>
-          <h2 className="text-3xl sm:text-5xl font-display font-bold text-white mb-6">Nos Tarifs</h2>
+          <h3 className="text-primary font-medium uppercase tracking-widest text-sm mb-3">Transparence</h3>
+          <h2 className="text-3xl sm:text-5xl font-display font-bold text-foreground mb-6">Nos Tarifs</h2>
           <p className="text-muted-foreground">
             Des tarifs clairs et justes. Les prix exacts peuvent varier selon la longueur et la densité de vos cheveux.
           </p>
@@ -90,19 +90,19 @@ export function Pricing() {
               transition={{ delay: index * 0.15 }}
               className={`relative rounded-2xl p-8 flex flex-col ${
                 pkg.highlight 
-                  ? "bg-gradient-to-b from-card to-background border-2 border-accent shadow-[0_0_30px_rgba(218,165,32,0.15)] transform md:-translate-y-4" 
+                  ? "bg-gradient-to-b from-card to-secondary/30 border-2 border-primary shadow-[0_0_30px_rgba(204,81,39,0.15)] transform md:-translate-y-4" 
                   : "bg-card border border-border"
               }`}
             >
               {pkg.highlight && (
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-1 bg-accent text-accent-foreground text-xs font-bold uppercase tracking-widest rounded-full">
+                <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-1 bg-primary text-white text-xs font-bold uppercase tracking-widest rounded-full">
                   Populaire
                 </div>
               )}
               
               <h4 className="text-xl font-bold text-foreground mb-2">{pkg.name}</h4>
               <div className="flex items-baseline gap-1 mb-4">
-                <span className="text-3xl font-display font-bold text-accent">{pkg.price}</span>
+                <span className="text-3xl font-display font-bold text-primary">{pkg.price}</span>
                 <span className="text-muted-foreground text-sm font-medium">FCFA</span>
               </div>
               <p className="text-muted-foreground text-sm mb-8">{pkg.description}</p>
@@ -121,7 +121,7 @@ export function Pricing() {
                 className={`w-full py-3 rounded-xl text-center font-semibold transition-all duration-300 ${
                   pkg.highlight
                     ? "bg-primary text-primary-foreground hover:bg-primary/90"
-                    : "bg-muted text-foreground hover:bg-accent hover:text-accent-foreground"
+                    : "bg-secondary text-foreground hover:bg-primary hover:text-white"
                 }`}
               >
                 Choisir ce forfait

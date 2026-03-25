@@ -28,15 +28,15 @@ export function Testimonials() {
   return (
     <section id="testimonials" className="py-24 bg-background relative overflow-hidden">
       {/* Decorative background blur */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/5 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/8 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 text-accent text-sm font-medium mb-6">
-            <Star className="w-4 h-4 fill-accent" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6">
+            <Star className="w-4 h-4 fill-primary" />
             76% de nos clientes nous recommandent
           </div>
-          <h2 className="text-3xl sm:text-5xl font-display font-bold text-white mb-6">Avis de nos Clientes</h2>
+          <h2 className="text-3xl sm:text-5xl font-display font-bold text-foreground mb-6">Avis de nos Clientes</h2>
           <p className="text-muted-foreground text-lg">
             Découvrez ce que nos clientes disent de leur expérience chez Hair SPA Dakar.
           </p>
@@ -56,7 +56,7 @@ export function Testimonials() {
               
               <div className="flex gap-1 mb-6">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-accent fill-accent" />
+                  <Star key={i} className="w-4 h-4 text-primary fill-primary" />
                 ))}
               </div>
               
@@ -72,7 +72,7 @@ export function Testimonials() {
                 />
                 <div>
                   <h4 className="text-foreground font-semibold text-sm">{testimonial.name}</h4>
-                  <p className="text-xs text-accent">Cliente fidèle</p>
+                  <p className="text-xs text-primary">Cliente fidèle</p>
                 </div>
               </div>
             </motion.div>

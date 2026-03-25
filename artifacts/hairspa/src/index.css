@@ -44,34 +44,34 @@
 }
 
 :root {
-  /* Dark Luxurious Premium Black and Gold Palette */
-  --background: 0 0% 5%;       /* #0D0D0D */
-  --foreground: 0 0% 95%;      /* #F2F2F2 */
-  
-  --primary: 33 100% 50%;      /* #FF8C00 Orange */
-  --primary-foreground: 0 0% 100%;
-  
-  --accent: 43 89% 48%;        /* #DAA520 Gold */
-  --accent-foreground: 0 0% 5%;
-  
-  --secondary: 43 89% 48%;     /* Gold */
-  --secondary-foreground: 0 0% 5%;
-  
-  --card: 0 0% 8%;             /* Slightly lighter black #141414 */
-  --card-foreground: 0 0% 90%;
-  --card-border: 43 30% 20%;   /* Subtle gold border */
-  
-  --border: 43 30% 20%;
-  --input: 0 0% 15%;
-  --ring: 43 89% 48%;          /* Gold ring */
-  
-  --muted: 0 0% 12%;
-  --muted-foreground: 0 0% 65%;
-  
-  --popover: 0 0% 8%;
-  --popover-foreground: 0 0% 95%;
-  --popover-border: 43 30% 20%;
-  
+  /* Hair SPA Dakar — Rose Corail & Orange Chaud (inspiré du logo) */
+  --background: 20 50% 98%;          /* Crème très clair #FEF8F5 */
+  --foreground: 10 15% 20%;          /* Charcoal chaud #302521 */
+
+  --primary: 18 70% 48%;             /* Orange DAKAR #CC5127 */
+  --primary-foreground: 0 0% 100%;   /* Blanc */
+
+  --accent: 5 55% 70%;               /* Rose corail du logo #D97A74 */
+  --accent-foreground: 0 0% 100%;
+
+  --secondary: 5 40% 92%;            /* Rose très doux #F5E4E3 */
+  --secondary-foreground: 10 15% 25%;
+
+  --card: 20 35% 97%;                /* Blanc rosé #FCF6F3 */
+  --card-foreground: 10 15% 22%;
+  --card-border: 10 25% 88%;         /* Bordure rose pâle */
+
+  --border: 10 20% 87%;              /* Rose pâle #EDD8D5 */
+  --input: 10 15% 91%;
+  --ring: 18 70% 48%;                /* Orange */
+
+  --muted: 15 20% 93%;               /* Gris rosé clair #EFE7E4 */
+  --muted-foreground: 10 10% 50%;    /* Gris moyen */
+
+  --popover: 20 35% 97%;
+  --popover-foreground: 10 15% 22%;
+  --popover-border: 10 25% 88%;
+
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
@@ -90,15 +90,25 @@
   }
 }
 
-/* Custom Utilities for Gold Glow */
+/* Glow rose pour hover */
 @layer utilities {
+  .rose-glow {
+    box-shadow: 0 0 20px rgba(217, 122, 116, 0.15);
+  }
+  .rose-glow-hover:hover {
+    box-shadow: 0 0 25px rgba(217, 122, 116, 0.3);
+  }
+  /* Alias legacy gold-glow → rose-glow for compatibility */
   .gold-glow {
-    box-shadow: 0 0 20px rgba(218, 165, 32, 0.15);
+    box-shadow: 0 0 20px rgba(217, 122, 116, 0.15);
   }
   .gold-glow-hover:hover {
-    box-shadow: 0 0 25px rgba(218, 165, 32, 0.3);
+    box-shadow: 0 0 25px rgba(217, 122, 116, 0.3);
   }
   .text-gradient-gold {
-    @apply text-transparent bg-clip-text bg-gradient-to-r from-[#DAA520] to-[#FF8C00];
+    background: linear-gradient(135deg, #D97A74, #CC5127);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }

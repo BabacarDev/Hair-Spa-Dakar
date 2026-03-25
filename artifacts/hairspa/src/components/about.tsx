@@ -38,7 +38,7 @@ export function About() {
             transition={{ duration: 0.8 }}
           >
             <h3 className="text-accent font-medium uppercase tracking-widest text-sm mb-3">Notre Histoire</h3>
-            <h2 className="text-3xl sm:text-4xl font-display font-bold text-white mb-6 relative inline-block">
+            <h2 className="text-3xl sm:text-4xl font-display font-bold text-foreground mb-6 relative inline-block">
               À Propos de Hair SPA Dakar
               <div className="absolute -bottom-2 left-0 w-1/3 h-1 bg-gradient-to-r from-accent to-transparent" />
             </h2>
