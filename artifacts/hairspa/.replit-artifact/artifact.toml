@@ -1,5 +1,5 @@
 kind = "web"
-previewPath = "/hairspa/"
+previewPath = "/"
 title = "Hair SPA Dakar - Soins Capillaires"
 version = "1.0.0"
 id = "artifacts/hairspa"
@@ -11,7 +11,7 @@ version = "1.0.0"
 
 [[services]]
 name = "web"
-paths = [ "/hairspa/" ]
+paths = [ "/" ]
 localPort = 24108
 
 [services.development]
@@ -28,4 +28,4 @@ to = "/index.html"
 
 [services.env]
 PORT = "24108"
-BASE_PATH = "/hairspa/"
+BASE_PATH = "/"
